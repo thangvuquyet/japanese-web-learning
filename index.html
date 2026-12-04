@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Shiba N3 · Học tiếng Nhật từ kana đến N3</title>
+<meta name="theme-color" content="#165E83">
+<script>try{var s=(JSON.parse(localStorage.getItem("shiba-n3-v1")||"{}").settings)||{};var t=s.theme||"auto";document.documentElement.dataset.theme=(t==="dark"||(t==="auto"&&matchMedia("(prefers-color-scheme: dark)").matches))?"dark":"light"}catch(e){}</script>
+<meta name="description" content="Học tiếng Nhật từ con số 0 đến JLPT N3: hiragana, katakana, từ vựng ôn bằng FSRS, kanji qua Hán Việt, ngữ pháp giải thích tiếng Việt, luyện nghe nói và đề thi thử.">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@500;700&display=swap">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar"></header>
+  <main id="view" tabindex="-1"></main>
+  <nav id="tabbar"></nav>
+</div>
+<div id="modal-root"></div>
+<div id="toast-root"></div>
+<canvas id="fx-canvas" aria-hidden="true"></canvas>
+<script src="js/data/kana.js"></script>
+<script src="js/data/vocab-n5.js"></script>
+<script src="js/data/vocab-n4.js"></script>
+<script src="js/data/vocab-n3a.js"></script>
+<script src="js/data/vocab-n3b.js"></script>
+<script src="js/data/kanji.js"></script>
+<script src="js/data/kanji-n3.js"></script>
+<script src="js/data/kanji-n3b.js"></script>
+<script src="js/data/grammar-n5.js"></script>
+<script src="js/data/grammar-n4.js"></script>
+<script src="js/data/grammar-n3.js"></script>
+<script src="js/data/grammar-n3b.js"></script>
+<script src="js/data/sentences.js"></script>
+<script src="js/data/sentences-n3.js"></script>
+<script src="js/data/sentences-n3b.js"></script>
+<script src="js/data/sentences-n5b.js"></script>
+<script src="js/data/reading.js"></script>
+<script src="js/data/listening.js"></script>
+<script src="js/data/skills-n4.js"></script>
+<script src="js/data/skills-n3.js"></script>
+<script src="js/data/skills-n3b.js"></script>
+<script src="js/data/extras.js"></script>
+<script src="js/data/para-usage.js"></script>
+<script src="js/config.js"></script>
+<script src="js/core/util.js"></script>
+<script src="js/core/sync.js"></script>
+<script src="js/core/sync-firebase.js"></script>
+<script src="js/core/merge.js"></script>
+<script src="js/core/store.js"></script>
+<script src="js/core/srs.js"></script>
+<script src="js/core/data.js"></script>
+<script src="js/core/mora.js"></script>
+<script src="js/core/voices.js"></script>
+<script src="js/core/clips.js"></script>
+<script src="js/core/speech.js"></script>
+<script src="js/ui/mascot.js"></script>
+<script src="js/core/fx.js"></script>
+<script src="js/core/qgen.js"></script>
+<script src="js/core/exam.js"></script>
+<script src="js/ui/icons.js"></script>
+<script src="js/ui/components.js"></script>
+<script src="js/ui/palette.js"></script>
+<script src="js/ui/pron.js"></script>
+<script src="js/ui/quiz.js"></script>
+<script src="js/ui/strokes.js"></script>
+<script src="js/app.js"></script>
+<script src="js/views/home.js"></script>
+<script src="js/views/path.js"></script>
+<script src="js/views/learn.js"></script>
+<script src="js/views/kana.js"></script>
+<script src="js/views/kanji.js"></script>
+<script src="js/views/review.js"></script>
+<script src="js/views/grammar.js"></script>
+<script src="js/views/exams.js"></script>
+<script src="js/views/speak.js"></script>
+<script src="js/views/words.js"></script>
+<script src="js/views/stats.js"></script>
+<script src="js/views/settings.js"></script>
+</body>
+</html>
